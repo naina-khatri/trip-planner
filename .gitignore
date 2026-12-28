@@ -1,0 +1,14 @@
+ # Log files
+ *.Log
+
+ # Temporary files
+ *.tem 
+
+ # Environment files
+ .env 
+
+ # OS generated files
+ .DS_Store
+ Thumbs.db
+ 
+
